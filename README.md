@@ -26,5 +26,3 @@ export OPENAI_API_KEY="your-key-here"
 ```bash
 python rag_engine.py
 ```
-```
-
